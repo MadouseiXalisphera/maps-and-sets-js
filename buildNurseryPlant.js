@@ -63,3 +63,12 @@ const displayCatalog = () => {
     })
     return catalogString
 }
+const displayPlantsSet = () => {
+    const arr = [];
+    for (const plant of catalog.keys()){
+        arr.push(plant.commonName);
+    }
+    return new Set(arr);
+};
+const plantsSet = displayPlantsSet();
+console.log(plantsSet);

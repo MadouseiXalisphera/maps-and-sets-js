@@ -1,6 +1,6 @@
 // const myFirstSet = new Set();
-// const treeSet = new Set(['Baobab', 'Jackalberry', 'Mopane Tree', 'Breadfruit']);
-
+const treeSet = new Set(['Baobab', 'Jackalberry', 'Mopane Tree', 'Breadfruit']);
+console.log(treeSet);
 // myFirstSet.add("test");
 // myFirstSet.add("load");
 // myFirstSet.add("hallo");
@@ -22,4 +22,4 @@ treeWeakSet.add({ name: 'Jackalberry' });
 treeWeakSet.add({ name: 'Mopane Tree' });
 treeWeakSet.add({ name: 'Breadfruit' });
 
-console.log(treeWeakSet.has('Baobab'));
+//console.log(treeWeakSet.has('Baobab'));
